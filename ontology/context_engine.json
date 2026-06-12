@@ -1,0 +1,20 @@
+{
+  "version": "ontology-v0",
+  "description": "Context dimensions that determine whether an otherwise good outfit is right for the moment.",
+  "dimensions": {
+    "season": ["spring", "summer", "fall", "winter"],
+    "weather": ["hot", "warm", "mild", "cool", "cold", "wet", "dry"],
+    "venue": ["office", "restaurant", "wedding", "travel", "resort", "outdoor", "home", "event"],
+    "geography": ["urban", "suburban", "coastal", "rural", "mountain", "tropical"],
+    "audience": ["professional", "social", "romantic", "family", "public", "creative"],
+    "time_of_day": ["morning", "afternoon", "evening", "late_night"],
+    "event_formality": ["casual", "smart_casual", "business", "cocktail", "formal", "black_tie"],
+    "user_objective": ["authority", "trust", "warmth", "status", "attraction", "competence", "creativity"]
+  },
+  "example": {
+    "item": "brunello_cucinelli_cashmere_coat",
+    "strong_context": "nyc_winter",
+    "weak_context": "florida_summer"
+  }
+}
+

@@ -1,0 +1,26 @@
+{
+  "version": "ontology-v0",
+  "description": "Outfit-level ontology for emergent meaning created by garment relationships.",
+  "principle": "Humans perceive wholes, not components.",
+  "attributes": {
+    "style_family": { "source": "ontology/style_taxonomy.json" },
+    "formality_range": { "type": "range", "min": 1, "max": 10 },
+    "dominant_signal": {
+      "values": ["authority", "trust", "warmth", "status", "attraction", "competence", "sophistication", "creativity"]
+    },
+    "color_hierarchy": {
+      "required_slots": ["primary", "secondary", "accent"]
+    },
+    "texture_balance": {
+      "values": ["flat", "controlled", "overloaded", "contrasted"]
+    },
+    "energy_of_fit": { "type": "score", "min": 1, "max": 10 }
+  },
+  "examples": [
+    {
+      "inputs": ["navy_polo", "white_trouser", "brown_suede_loafer"],
+      "output": "resort_ivy"
+    }
+  ]
+}
+

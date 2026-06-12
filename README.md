@@ -93,6 +93,19 @@ Validate the lake:
 python3 tools/validate_lake.py
 ```
 
+Validate Ontology v0:
+
+```bash
+npm run validate:ontology
+```
+
+Ontology v0 lives in:
+
+- `docs/ontology_v0.md`
+- `ontology/`
+- `schemas/ontology_classification.schema.json`
+- `examples/ontology_classification.example.json`
+
 Upload a manifest to Alex's API:
 
 ```bash
@@ -151,7 +164,7 @@ look_001.json
 
 ## Scraper Output
 
-[scrapers/vogue_archive_playwright.js](/Users/m4travisrussell/Documents/New%20project/scrapers/vogue_archive_playwright.js) writes:
+`scrapers/vogue_archive_playwright.js` writes:
 
 - `downloads/vogue_menswear_metadata/menswear_ingest_payload.json`
 - timestamped payload backups
@@ -172,7 +185,7 @@ HEADLESS=1
 
 ## CRM
 
-[crm/server.js](/Users/m4travisrussell/Documents/New%20project/crm/server.js) runs a local clienteling CRM for collecting styling-relevant client data.
+`crm/server.js` runs a local clienteling CRM for collecting styling-relevant client data.
 
 It stores records in:
 

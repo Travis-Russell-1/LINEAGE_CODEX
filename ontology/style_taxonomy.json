@@ -1,0 +1,109 @@
+{
+  "version": "ontology-v0",
+  "description": "Style categories as signal clusters rather than rigid boxes.",
+  "styles": [
+    {
+      "id": "classic",
+      "label": "Classic",
+      "family": "classic",
+      "signals": ["timeless", "controlled", "low_noise"]
+    },
+    {
+      "id": "classic_gentleman",
+      "label": "Classic Gentleman",
+      "family": "classic",
+      "signals": ["authority", "polish", "tradition"]
+    },
+    {
+      "id": "old_money",
+      "label": "Old Money",
+      "family": "classic",
+      "signals": ["status", "restraint", "heritage"]
+    },
+    {
+      "id": "polished_intellectual",
+      "label": "Polished Intellectual",
+      "family": "classic",
+      "signals": ["competence", "sophistication", "trust"]
+    },
+    {
+      "id": "contemporary",
+      "label": "Contemporary",
+      "family": "modern",
+      "signals": ["current", "clean", "urban"]
+    },
+    {
+      "id": "minimalist",
+      "label": "Minimalist",
+      "family": "modern",
+      "signals": ["restraint", "precision", "low_noise"]
+    },
+    {
+      "id": "neo_ivy",
+      "label": "Neo-Ivy",
+      "family": "ivy",
+      "signals": ["academic", "casual_authority", "heritage"]
+    },
+    {
+      "id": "quiet_luxury",
+      "label": "Quiet Luxury",
+      "family": "luxury",
+      "signals": ["status", "restraint", "material_quality"]
+    },
+    {
+      "id": "dark_academia",
+      "label": "Dark Academia",
+      "family": "academic",
+      "signals": ["intellectual", "moody", "heritage"]
+    },
+    {
+      "id": "casual",
+      "label": "Casual",
+      "family": "casual",
+      "signals": ["approachable", "low_formality", "ease"]
+    },
+    {
+      "id": "golden_retriever",
+      "label": "Golden Retriever",
+      "family": "casual",
+      "signals": ["warmth", "approachability", "optimism"]
+    },
+    {
+      "id": "rugged",
+      "label": "Rugged",
+      "family": "utility",
+      "signals": ["durability", "masculinity", "physicality"]
+    },
+    {
+      "id": "outdoorsman",
+      "label": "Outdoorsman",
+      "family": "utility",
+      "signals": ["function", "weather_readiness", "earthiness"]
+    },
+    {
+      "id": "experimental",
+      "label": "Experimental",
+      "family": "expressive",
+      "signals": ["risk", "creativity", "novelty"]
+    },
+    {
+      "id": "avant_garde",
+      "label": "Avant Garde",
+      "family": "expressive",
+      "signals": ["conceptual", "aggressive", "artistic"]
+    },
+    {
+      "id": "fashion_forward",
+      "label": "Fashion Forward",
+      "family": "expressive",
+      "signals": ["trend_literate", "risk", "attention"]
+    },
+    {
+      "id": "artistic",
+      "label": "Artistic",
+      "family": "expressive",
+      "signals": ["creativity", "individuality", "texture"]
+    }
+  ]
+}
+

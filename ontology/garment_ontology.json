@@ -1,0 +1,48 @@
+{
+  "version": "ontology-v0",
+  "description": "Garment-level attributes for classifying a single clothing item.",
+  "categories": [
+    "tailoring",
+    "knitwear",
+    "shirt",
+    "trouser",
+    "outerwear",
+    "footwear",
+    "accessory"
+  ],
+  "attributes": {
+    "formality": { "type": "score", "min": 1, "max": 10 },
+    "structure": { "values": ["soft", "medium", "high"] },
+    "visual_noise": { "values": ["low", "medium", "high"] },
+    "authority": { "type": "score", "min": 1, "max": 10 },
+    "approachability": { "type": "score", "min": 1, "max": 10 },
+    "status": { "type": "score", "min": 1, "max": 10 },
+    "seasonality": { "values": ["spring", "summer", "fall", "winter", "all_season"] },
+    "silhouette": { "values": ["slim", "tailored", "relaxed", "oversized", "structured"] },
+    "drape": { "values": ["clean", "fluid", "stiff", "collapsed"] }
+  },
+  "examples": [
+    {
+      "name": "polo_shirt",
+      "category": "knitwear",
+      "subcategory": "polo",
+      "formality": 3,
+      "structure": "soft",
+      "visual_noise": "low",
+      "authority": 5,
+      "approachability": 8
+    },
+    {
+      "name": "sport_coat",
+      "category": "tailoring",
+      "subcategory": "sport_coat",
+      "formality": 7,
+      "structure": "high",
+      "visual_noise": "medium",
+      "authority": 8,
+      "approachability": 5,
+      "status": 8
+    }
+  ]
+}
+

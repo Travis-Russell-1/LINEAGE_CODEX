@@ -1,0 +1,20 @@
+{
+  "version": "ontology-v0",
+  "description": "Human surface variables used before garment and outfit scoring.",
+  "dimensions": {
+    "skin_tone": {
+      "values": ["cool", "warm", "neutral", "olive", "deep"]
+    },
+    "hair": {
+      "values": ["light", "medium", "dark", "silver"]
+    },
+    "eyes": {
+      "values": ["blue", "green", "hazel", "brown", "dark_brown"]
+    },
+    "contrast_level": {
+      "values": ["low", "medium", "high"]
+    }
+  },
+  "principle": "The same garment can score differently on different humans."
+}
+

@@ -1,0 +1,23 @@
+{
+  "version": "ontology-v0",
+  "description": "Failure domains for explaining why an outfit does not work.",
+  "domains": [
+    {
+      "id": "fit_failure",
+      "label": "Fit Failure",
+      "failures": ["length", "width", "drape", "scale", "proportion"]
+    },
+    {
+      "id": "signal_failure",
+      "label": "Signal Failure",
+      "failures": ["too_much_status", "too_little_authority", "visual_confusion", "wrong_tribe_signal", "unclear_intention"]
+    },
+    {
+      "id": "context_failure",
+      "label": "Context Failure",
+      "failures": ["wrong_season", "wrong_venue", "wrong_audience", "wrong_formality", "wrong_climate"]
+    }
+  ],
+  "penalty_range": { "min": 0, "max": 10 }
+}
+

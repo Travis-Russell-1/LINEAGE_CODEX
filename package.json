@@ -5,6 +5,7 @@
   "description": "LINEAGE local-first image metadata lake and ingestion tools.",
   "scripts": {
     "api": "node api/server.js",
+    "validate:ontology": "python3 tools/validate_ontology.py",
     "validate:lake": "python3 tools/validate_lake.py",
     "crm": "node crm/server.js",
     "scrape:vogue": "node scrapers/vogue_archive_playwright.js"

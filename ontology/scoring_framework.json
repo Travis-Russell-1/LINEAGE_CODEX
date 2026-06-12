@@ -1,0 +1,33 @@
+{
+  "version": "ontology-v0",
+  "description": "Composable scoring framework for LINEAGE recommendations.",
+  "score_families": [
+    "human_match",
+    "garment_quality",
+    "outfit_coherence",
+    "psychological_match",
+    "context_match",
+    "failure_penalty",
+    "taste_score",
+    "final_recommendation"
+  ],
+  "formula": {
+    "final_score": [
+      "+ visual_similarity",
+      "+ human_match",
+      "+ psychological_match",
+      "+ emotional_coherence",
+      "+ context_match",
+      "+ taste_score",
+      "- failure_penalty"
+    ]
+  },
+  "principles": [
+    "Scores are relationship-dependent.",
+    "Scores must expose components.",
+    "Scores must preserve ontology version.",
+    "Scores must distinguish absence of evidence from negative evidence.",
+    "Scores should be testable against human review."
+  ]
+}
+

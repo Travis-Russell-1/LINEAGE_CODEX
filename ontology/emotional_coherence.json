@@ -1,0 +1,25 @@
+{
+  "version": "ontology-v0",
+  "description": "Measures whether the garments in an outfit tell the same story.",
+  "score_range": { "min": 1, "max": 10 },
+  "story_relationships": [
+    "aligned",
+    "intentional_tension",
+    "mixed_but_stable",
+    "conflicted",
+    "incoherent"
+  ],
+  "examples": [
+    {
+      "inputs": ["navy_blazer", "grey_trouser", "penny_loafer"],
+      "story": "executive",
+      "coherence": 9.5
+    },
+    {
+      "inputs": ["executive_blazer", "beach_trouser", "combat_boot"],
+      "stories": ["executive", "resort", "aggression"],
+      "coherence": 3.2
+    }
+  ]
+}
+

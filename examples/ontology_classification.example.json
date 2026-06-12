@@ -1,0 +1,57 @@
+{
+  "ontology_version": "ontology-v0",
+  "status": "classified",
+  "style_family": "quiet_luxury",
+  "human_signal": {
+    "contrast_level": "low"
+  },
+  "garments": [
+    {
+      "category": "tailoring",
+      "subcategory": "sport_coat",
+      "structure": "high",
+      "formality": 7
+    }
+  ],
+  "outfit": {
+    "color_hierarchy": {
+      "primary": "camel",
+      "secondary": "cream",
+      "accent": "burgundy"
+    },
+    "texture_balance": "controlled",
+    "energy_of_fit": 5
+  },
+  "psychological_effect": {
+    "authority": 7,
+    "trust": 8,
+    "warmth": 6,
+    "status": 8,
+    "sophistication": 9
+  },
+  "emotional_coherence": {
+    "score": 8.4,
+    "story": "restrained luxury",
+    "relationship": "aligned"
+  },
+  "context_match": {
+    "score": 8.1,
+    "season": "fall",
+    "venue": "restaurant"
+  },
+  "failure_mapping": [],
+  "scoring": {
+    "final_score": 8.6,
+    "components": {
+      "visual_similarity": 7.4,
+      "human_match": 9.2,
+      "psychological_match": 8.7,
+      "emotional_coherence": 8.4,
+      "context_match": 8.1,
+      "taste_score": 8.8,
+      "failure_penalty": 0
+    },
+    "confidence": 0.78
+  }
+}
+

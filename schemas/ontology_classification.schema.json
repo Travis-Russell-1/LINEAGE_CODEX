@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lineage.local/schemas/ontology_classification.schema.json",
+  "title": "LINEAGE Ontology Classification",
+  "type": "object",
+  "required": [
+    "ontology_version",
+    "status",
+    "style_family",
+    "psychological_effect",
+    "emotional_coherence",
+    "context_match",
+    "failure_mapping",
+    "scoring"
+  ],
+  "properties": {
+    "ontology_version": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["unclassified", "queued", "classified", "rejected"]
+    },
+    "style_family": {
+      "type": ["string", "null"]
+    },
+    "human_signal": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "garments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    "outfit": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "psychological_effect": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 1,
+        "maximum": 10
+      }
+    },
+    "emotional_coherence": {
+      "type": "object",
+      "required": ["score"],
+      "properties": {
+        "score": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "story": {
+          "type": ["string", "null"]
+        },
+        "relationship": {
+          "type": ["string", "null"]
+        }
+      },
+      "additionalProperties": true
+    },
+    "context_match": {
+      "type": "object",
+      "required": ["score"],
+      "properties": {
+        "score": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 10
+        }
+      },
+      "additionalProperties": true
+    },
+    "failure_mapping": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["domain", "failure", "penalty"],
+        "properties": {
+          "domain": {
+            "type": "string"
+          },
+          "failure": {
+            "type": "string"
+          },
+          "penalty": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10
+          },
+          "explanation": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "scoring": {
+      "type": "object",
+      "required": ["final_score", "components"],
+      "properties": {
+        "final_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "components": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number"
+          }
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}
+

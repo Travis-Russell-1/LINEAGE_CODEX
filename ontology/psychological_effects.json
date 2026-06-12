@@ -1,0 +1,36 @@
+{
+  "version": "ontology-v0",
+  "description": "Psychological effects communicated by garments and outfits.",
+  "effects": [
+    "authority",
+    "trust",
+    "warmth",
+    "status",
+    "attraction",
+    "competence",
+    "sophistication",
+    "creativity"
+  ],
+  "score_range": { "min": 1, "max": 10 },
+  "examples": [
+    {
+      "item": "navy_suit",
+      "scores": {
+        "authority": 9,
+        "trust": 8,
+        "warmth": 4,
+        "status": 8
+      }
+    },
+    {
+      "item": "cream_linen_suit",
+      "scores": {
+        "authority": 6,
+        "trust": 8,
+        "warmth": 9,
+        "status": 7
+      }
+    }
+  ]
+}
+
