@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lineage.local/schemas/batch_manifest.schema.json",
+  "title": "LINEAGE Batch Manifest Line",
+  "type": "object",
+  "required": ["image_id", "record_path", "storage_path"],
+  "properties": {
+    "image_id": {
+      "type": "string",
+      "pattern": "^[a-fA-F0-9]{32}$"
+    },
+    "record_path": {
+      "type": "string"
+    },
+    "storage_path": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}
+

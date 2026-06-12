@@ -1,0 +1,1 @@
+Fashion intelligence platform powered by ontology and vector search.

@@ -1,0 +1,30 @@
+{
+  "id": "img_01h_lineage_example",
+  "brand": "Ralph Lauren",
+  "category": "sport coat",
+  "color": "camel",
+  "silhouette": "tailored",
+  "style_signals": [
+    "proportion",
+    "texture",
+    "authority"
+  ],
+  "psychological_effect": "authority",
+  "emotional_coherence": {
+    "score": 0.82,
+    "label": "high"
+  },
+  "failure_mapping": [],
+  "source": {
+    "type": "example",
+    "url": null,
+    "rights_status": "unknown"
+  },
+  "processing": {
+    "ingested": true,
+    "embedded": false,
+    "classified": true,
+    "ontology_version": "draft-001"
+  }
+}
+

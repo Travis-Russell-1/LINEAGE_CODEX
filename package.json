@@ -1,0 +1,15 @@
+{
+  "name": "lineage-data-lake",
+  "version": "0.1.0",
+  "private": true,
+  "description": "LINEAGE local-first image metadata lake and ingestion tools.",
+  "scripts": {
+    "api": "node api/server.js",
+    "validate:lake": "python3 tools/validate_lake.py",
+    "crm": "node crm/server.js",
+    "scrape:vogue": "node scrapers/vogue_archive_playwright.js"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0"
+  }
+}

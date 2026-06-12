@@ -1,0 +1,3 @@
+- Build ingest service
+- Build ontology service
+- Acquire 100k images

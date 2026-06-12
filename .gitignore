@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+node_modules/
+*.zip
+
+# The data lake can become huge. Keep structure, not payload.
+data_lake/objects/**
+data_lake/records/**
+data_lake/manifests/**
+data_lake/quarantine/**
+data_lake/api_ingest/**
+!data_lake/objects/.gitkeep
+!data_lake/objects/images/.gitkeep
+!data_lake/records/.gitkeep
+!data_lake/manifests/.gitkeep
+!data_lake/quarantine/.gitkeep
+!data_lake/api_ingest/.gitkeep
+
+# Local CRM data contains client information.
+crm_data/

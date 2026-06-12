@@ -1,0 +1,7 @@
+tw.enty.one/stack_twentyone/core@v1.0.0			# twentyone core
+
+github.com/aerospike/aerospike-client-go/v7		# aerospike 
+github.com/go-chi/chi/v5						# chi
+github.com/redis/go-redis/v9@v9.14.0			# redis
+github.com/google/uuid							# uuid
+github.com/cespare/xxhash/v2					# xxhash

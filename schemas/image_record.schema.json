@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lineage.local/schemas/image_record.schema.json",
+  "title": "LINEAGE Image Record",
+  "type": "object",
+  "required": [
+    "image_id",
+    "md5",
+    "sha256",
+    "storage_path",
+    "original_path",
+    "bytes",
+    "extension",
+    "source",
+    "metadata",
+    "ontology",
+    "embeddings"
+  ],
+  "properties": {
+    "image_id": {
+      "type": "string",
+      "pattern": "^[a-fA-F0-9]{32}$"
+    },
+    "md5": {
+      "type": "string",
+      "pattern": "^[a-fA-F0-9]{32}$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-fA-F0-9]{64}$"
+    },
+    "storage_path": {
+      "type": "string"
+    },
+    "original_path": {
+      "type": "string"
+    },
+    "bytes": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "extension": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "required": ["kind", "uri"],
+      "properties": {
+        "kind": {
+          "type": "string"
+        },
+        "uri": {
+          "type": "string"
+        },
+        "brand": {
+          "type": ["string", "null"]
+        },
+        "collection": {
+          "type": ["string", "null"]
+        },
+        "season": {
+          "type": ["string", "null"]
+        },
+        "source_url": {
+          "type": ["string", "null"]
+        }
+      },
+      "additionalProperties": true
+    },
+    "metadata": {
+      "type": "object"
+    },
+    "ontology": {
+      "type": "object",
+      "required": ["tags", "status"],
+      "properties": {
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "status": {
+          "type": "string",
+          "enum": ["unclassified", "queued", "classified", "rejected"]
+        }
+      },
+      "additionalProperties": true
+    },
+    "embeddings": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["pending", "queued", "complete", "failed"]
+        },
+        "models": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}
+

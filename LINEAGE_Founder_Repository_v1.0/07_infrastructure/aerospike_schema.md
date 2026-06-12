@@ -1,0 +1,6 @@
+
+image_id
+embedding
+metadata
+ontology_tags
+confidence_score

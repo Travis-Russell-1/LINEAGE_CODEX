@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LINEAGE CRM</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">LINEAGE CRM</p>
+        <h1>Client Intelligence</h1>
+      </div>
+      <div class="connection">
+        <span id="liveDot" class="dot"></span>
+        <span id="liveText">Connecting</span>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="sidebar">
+        <div class="toolbar">
+          <input id="searchInput" type="search" placeholder="Search clients, archetypes, brands" />
+          <select id="statusFilter" aria-label="Status filter">
+            <option value="">All status</option>
+            <option value="lead">Lead</option>
+            <option value="active">Active</option>
+            <option value="paused">Paused</option>
+            <option value="archived">Archived</option>
+          </select>
+        </div>
+        <div class="metrics">
+          <div>
+            <strong id="clientCount">0</strong>
+            <span>Clients</span>
+          </div>
+          <div>
+            <strong id="activeCount">0</strong>
+            <span>Active</span>
+          </div>
+          <div>
+            <strong id="followupCount">0</strong>
+            <span>Follow-ups</span>
+          </div>
+        </div>
+        <div id="clientList" class="client-list"></div>
+      </section>
+
+      <section class="detail">
+        <form id="clientForm" class="panel">
+          <div class="form-head">
+            <div>
+              <p class="eyebrow">Profile</p>
+              <h2 id="formTitle">New Client</h2>
+            </div>
+            <div class="actions">
+              <button type="button" id="newClientButton">New</button>
+              <button type="submit" class="primary">Save</button>
+            </div>
+          </div>
+
+          <div class="grid two">
+            <label>
+              <span>Full name</span>
+              <input name="full_name" required autocomplete="name" />
+            </label>
+            <label>
+              <span>Email</span>
+              <input name="email" type="email" autocomplete="email" />
+            </label>
+            <label>
+              <span>Phone</span>
+              <input name="phone" autocomplete="tel" />
+            </label>
+            <label>
+              <span>City</span>
+              <input name="city" autocomplete="address-level2" />
+            </label>
+            <label>
+              <span>Status</span>
+              <select name="status">
+                <option value="lead">Lead</option>
+                <option value="active">Active</option>
+                <option value="paused">Paused</option>
+                <option value="archived">Archived</option>
+              </select>
+            </label>
+            <label>
+              <span>Priority</span>
+              <select name="priority">
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+                <option value="low">Low</option>
+              </select>
+            </label>
+            <label>
+              <span>Consent</span>
+              <select name="consent_status">
+                <option value="unknown">Unknown</option>
+                <option value="granted">Granted</option>
+                <option value="limited">Limited</option>
+                <option value="revoked">Revoked</option>
+              </select>
+            </label>
+            <label>
+              <span>Source</span>
+              <input name="source" placeholder="Referral, fitting, Instagram" />
+            </label>
+          </div>
+
+          <div class="grid two">
+            <label>
+              <span>Budget range</span>
+              <input name="budget_range" placeholder="$2K-$5K, MTM, luxury" />
+            </label>
+            <label>
+              <span>Next action date</span>
+              <input name="next_action_at" type="date" />
+            </label>
+          </div>
+
+          <label>
+            <span>Next action</span>
+            <input name="next_action" placeholder="Send capsule board, book fitting, request measurements" />
+          </label>
+
+          <div class="section-title">Physical Surface + Geometry</div>
+          <div class="grid two">
+            <label>
+              <span>Visual Contrast Index</span>
+              <select name="physical_profile.visual_contrast_index">
+                <option value="">Unscored</option>
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+              </select>
+            </label>
+            <label>
+              <span>Skin tone notes</span>
+              <input name="physical_profile.skin_tone_notes" />
+            </label>
+            <label>
+              <span>Hair / eye notes</span>
+              <input name="physical_profile.hair_eye_notes" />
+            </label>
+            <label>
+              <span>Body geometry notes</span>
+              <input name="physical_profile.body_geometry_notes" />
+            </label>
+          </div>
+
+          <div class="section-title">Style Intelligence</div>
+          <div class="grid two">
+            <label>
+              <span>Archetypes</span>
+              <input name="style_profile.archetypes" placeholder="Soft Ivy, Rugged Americana" />
+            </label>
+            <label>
+              <span>Preferred brands</span>
+              <input name="style_profile.preferred_brands" placeholder="RLPL, Cucinelli, Zegna" />
+            </label>
+            <label>
+              <span>Avoided items</span>
+              <input name="style_profile.avoided_items" placeholder="skinny denim, high shine" />
+            </label>
+            <label>
+              <span>Visual Character Index</span>
+              <input name="style_profile.visual_character_index" placeholder="rugged-refined, relaxed-structured" />
+            </label>
+          </div>
+          <div class="grid three">
+            <label>
+              <span>Palette notes</span>
+              <textarea name="style_profile.palette_notes"></textarea>
+            </label>
+            <label>
+              <span>Silhouette notes</span>
+              <textarea name="style_profile.silhouette_notes"></textarea>
+            </label>
+            <label>
+              <span>Fabric notes</span>
+              <textarea name="style_profile.fabric_notes"></textarea>
+            </label>
+          </div>
+
+          <div class="section-title">Measurements</div>
+          <div class="grid four">
+            <label>
+              <span>Height</span>
+              <input name="measurements.height" />
+            </label>
+            <label>
+              <span>Jacket</span>
+              <input name="measurements.jacket" />
+            </label>
+            <label>
+              <span>Trouser</span>
+              <input name="measurements.trouser" />
+            </label>
+            <label>
+              <span>Shoe</span>
+              <input name="measurements.shoe" />
+            </label>
+          </div>
+          <label>
+            <span>Measurement notes</span>
+            <textarea name="measurements.notes"></textarea>
+          </label>
+        </form>
+
+        <section class="panel image-panel">
+          <div class="form-head">
+            <div>
+              <p class="eyebrow">Visual Intake</p>
+              <h2>Client Images</h2>
+            </div>
+            <label class="upload-button">
+              <input id="imageUpload" type="file" accept="image/*" />
+              Upload Image
+            </label>
+          </div>
+          <div id="imageStatus" class="image-status">Select a client, then upload a fit photo, reference, or client portrait.</div>
+          <div id="imageGrid" class="image-grid"></div>
+        </section>
+
+        <section class="panel notes-panel">
+          <div class="form-head">
+            <div>
+              <p class="eyebrow">Timeline</p>
+              <h2>Notes</h2>
+            </div>
+            <button type="button" id="exportButton">Export JSON</button>
+          </div>
+          <form id="noteForm" class="note-form">
+            <select name="kind">
+              <option value="note">Note</option>
+              <option value="call">Call</option>
+              <option value="fitting">Fitting</option>
+              <option value="recommendation">Recommendation</option>
+            </select>
+            <input name="body" placeholder="Add client context, fitting feedback, taste signal" />
+            <button type="submit" class="primary">Add</button>
+          </form>
+          <div id="notesList" class="notes-list"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

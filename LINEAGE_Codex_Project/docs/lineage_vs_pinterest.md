@@ -1,0 +1,1 @@
+LINEAGE focuses on judgment, not discovery.
